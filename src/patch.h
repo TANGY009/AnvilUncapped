@@ -26,7 +26,7 @@
 #endif
 
 #define MOD_NAME "AnvilUncapped"
-#define MAX_PATTERN_BYTES 512
+#define MAX_PATTERN_BYTES 1024
 #define MAX_QUEUE_ENTRIES 64
 
 #ifdef __ANDROID__

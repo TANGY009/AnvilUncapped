@@ -31,13 +31,13 @@ void HookInfinite() {
 
     // AnvilContainerScreenValidator::getCraftResult
     Patch::Queue(
-        "BE 27 00 00 00 0F 4C F1 41 84 ?? 0F 44 F1 75 ?? 83 F9 28 7C",
-        "89 CE 90 90 90 0F 4C F1 41 84 ?? 0F 44 F1 75 ?? 83 F9 28 EB"
-    );
+		"41 BF 27 00 00 00 44 0F 4C F9 41 84 C5 44 0F 44 F9 75 ?? 83 F9 28 7C",
+		"41 89 CF 90 90 90 44 0F 4C F9 41 84 C5 44 0F 44 F9 75 ?? 83 F9 28 EB"
+	);
 
     if (!isServer) {
         // AnvilContainerManagerController::updatePreviewItem
-        Patch::Queue("83 F8 28 7C", "83 F8 28 EB");
+        Patch::Queue("83 F8 28 7C 0A", "83 F8 28 EB 0A");
         Patch::Queue("00 83 BE C8 00 00 00 28 7C", "00 83 BE C8 00 00 00 28 EB");
 
         // AnvilContainerManagerController::getCostText
